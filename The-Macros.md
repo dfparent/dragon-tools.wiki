@@ -4,16 +4,17 @@ There are many new macros in my collection.  There are also some improvements/bu
 
 <h1>How my macros work</h1>
 KnowBrainer has an awful bug that will cause changes you make to global commands to be randomly lost.  It has something to do with how it makes changes to the in-memory macros vs how it persists them in XML.  I can't tell you how many times I have lost hours of work to this bug which they show no interest in fixing in this release (3 years later!).  As a result, I have designed a work around that allows me to store my work in external files and INCLUDE them in my macros stored in the XML.  Note that this is NOT an XML include, but a Visual Basic include and is a function of the VB engine. 
-
+<p>
 For example, here is the body of a simple macro in my collection called "center mouse":
+</p><p>
 
-`'#Uses "C:\Users\KnowBrainer\CommonModules\mouse.bas"`
-
-`Sub Main`
-     `CenterMouseOnActiveWindow`
+`'#Uses "C:\Users\KnowBrainer\CommonModules\mouse.bas"`<br>
+`Sub Main`<br>
+     `CenterMouseOnActiveWindow`<br>
 `End Sub`
 
-This macro repositions the mouse pointer at the center of the currently active window.  The actual macro code is shown with a "'#Uses" directive that points to a basic file at C:\Users\KnowBrainer\CommonModules\mouse.bas.  Inside that file is a VB subroutine called CenterMouseOnActiveWindow which contains all the code needed to reposition the mouse at the center of the active window.  If this macro every gets lost by KB, all of the involved logic will still be in mouse.bas and I only need to recreate the above 3 lines of code to get the macro working again.
+<p>
+This macro repositions the mouse pointer at the center of the currently active window.  The actual macro code is included with a "'#Uses" directive that points to a Visual Basic file at C:\Users\KnowBrainer\CommonModules\mouse.bas.  Inside that file is a VB subroutine called CenterMouseOnActiveWindow which contains all the code needed to reposition the mouse at the center of the active window.  If this macro ever gets lost by KB, all of the complicated logic will still be in mouse.bas and I only need to recreate the above 4 lines of code to get the macro working again.
 
 
  
