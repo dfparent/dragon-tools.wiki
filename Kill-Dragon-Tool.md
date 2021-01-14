@@ -2,7 +2,7 @@ Sometimes, Dragon is naughty. Sometimes, Dragon crashes. And when it does, it us
 
 What a hassle when you're in the middle of a thought and have all your apps open!
 
-The Kill Dragon Tool was created to make it easy to clean up after a Dragon crash so that you can restart Dragon safely and cleanly 99.9% of the time WITHOUT having to log out or reboot.
+The Kill Dragon Tool was created to make it easy to clean up after a Dragon crash so that you can restart Dragon and Knowbrainer safely and cleanly 99.9% of the time WITHOUT having to log out or reboot.  It also works if Knowbrainer has frozen but I have found that to be a rare occurrence.
 
 The tool is located at C:\Users\Knowbrainer\CommonModules\KillDragon\KillDragon.exe.
 
