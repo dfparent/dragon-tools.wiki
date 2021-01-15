@@ -35,6 +35,19 @@ These macros give you some rudimentary functionality to select and modify text i
 
 <h1>Record/playback commands macros</h1>
 
-<h1>"run startup commands"</h1>
+<h1>Special single commands</h1>
+"run startup commands"
+type
+dictate
+big type
 
+<h1>For Software Developers</h1>
+Static case
+under case
+camel
+pascal
+hyphen case
+"code" macros
+"symbol"
+"dot"
 </table>
