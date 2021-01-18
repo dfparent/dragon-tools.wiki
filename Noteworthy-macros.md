@@ -28,8 +28,22 @@ These macros give you some rudimentary functionality to select and modify text i
   <li>"line fix apostrophe" to replace 's with s.</li>
   <li>"line fix Andy" to replace "and" with "an".</li>
   </ul>
-
+</ul>
 <h1>Touch macros</h1>
+<p>
+These macros allow you to assign names to click locations within applications. Using voice commands, you can define a mouse location as a click location and give it a name. You can then use other voice commands to tell Dragon to click the mouse in that predetermined location by saying the name. You can define different click locations for different applications and the macros will save the locations to disk so that you can use them in your next Dragon session without having to redefine them. You can define, list, use, and delete locations all using voice commands.
+</p>
+<p>
+WARNING:  defining click locations in this matter is very fragile, because it does not have any application context. Depending on the location, even resizing an application window can move screen elements around and break your click locations.  They are literally an X and Y coordinate from the corner of the application window.  So if by resizing the window you move the button that you intend to click relative to the corner of the window, the X and Y coordinates may now rest over some other screen element.
+</p>
+<p>
+I have other utilities that can be used to define click locations relative to different corners of the window so that, for example, if you want to click on some screen element that is docked to the bottom of the window, defining the click location relative to the bottom of the window might produce more predictable results after resizing. This functionality, however, is not available in the hands-free "touch location" set of macros.  You have to define the macros yourself by hand.
+</p>
+
+<h3>How to use</h3>
+<ul>
+<li>
+</ul>
 
 <h1>Person macros</h1>
 
