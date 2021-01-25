@@ -2,10 +2,17 @@
 Usually, you can tell which macros are mine in which came originally with Knowbrainer by the capitalization of the command name. I usually keep my command names in all lowercase and Knowbrainer usually capitalizes the words and their commands.
 </p>
 <p>
-I have not (nor will I) document every macro I have made.  Many macros are simple enough that the command name should be self explanatory.  Some macros have some helpful information in the description which you can read when you edit the command.  There are more fancy macros or collections of macros that are worth mentioning, however.  The below table summarizes them:
+I have not (nor will I) document every macro I have made.  Many macros are simple enough that the command name should be self explanatory.  Some macros have some helpful information in the description which you can read when you edit the command.  There are more fancy macros or collections of macros that are worth mentioning, however.
 </p>
- 
-<h1>Line macros</h1>
+<a href="#LineMacros">Line Macros</a><br>
+<a href="#TouchMacros">Touch Macros</a><br>
+<a href="#PersonMacros">Person Macros</a><br>
+<a href="#PlaybackMacros">Record/Playback Commands Macros</a><br>
+<a href="#SingleCommands">Special Single Commands</a><br>
+<a href="#ForDevelopers">For Software Developers</a><br>
+</p>
+
+<h1 id="LineMacros">Line macros</h1>
 
 When dictating into a supported application, Dragon enables "Select and say" functionality which allows you to select text by using commands. If you are dictating into an unsupported application, you are forced to use the dictation box which is painfully slow and cumbersome to use.  Enter the "line macros".  <br><br> 
 
@@ -29,7 +36,7 @@ These macros give you some rudimentary functionality to select and modify text i
   <li>"line fix Andy" to replace "and" with "an".</li>
   </ul>
 </ul>
-<h1>Touch macros</h1>
+<h1 id="TouchMacros">Touch macros</h1>
 <p>
 These macros allow you to assign names to click locations within applications. Using voice commands, you can define a mouse location as a click location and give it a name. You can then use other voice commands to tell Dragon to click the mouse in that predetermined location by saying the name. You can define different click locations for different applications and the macros will save the locations to disk so that you can use them in your next Dragon session without having to redefine them. You can define, list, use, and delete locations all using voice commands.
 </p>
@@ -50,17 +57,17 @@ I have other utilities that can be used to define click locations relative to di
 <li>To move the mouse to a touch location without clicking, say "touch move &lt;location name&gt;".</li>
 </ul>
 
-<h1>Person macros</h1>
+<h1 id="PersonMacros">Person macros</h1>
 
-<h1>Record/playback commands macros</h1>
+<h1 id="PlaybackMacros">Record/playback commands macros</h1>
 
-<h1>Special single commands</h1>
+<h1 id="SingleCommands">Special single commands</h1>
 "run startup commands"
 type
 dictate
 big type
 
-<h1>For Software Developers</h1>
+<h1 id="ForDevelopers">For Software Developers</h1>
 Static case
 under case
 camel
