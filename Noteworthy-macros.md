@@ -42,7 +42,12 @@ I have other utilities that can be used to define click locations relative to di
 
 <h3>How to use</h3>
 <ul>
-<li>
+<li>To show a list of all defined touch locations for the current application, say "touch location list".</li>
+<li>To define a new touch location, position the mouse where you want it to click and say "touch location add &lt;location name&gt;"</li>
+<li>To delete an existing touch location, say "touch location remove &lt;location name&gt;"</li>
+<li>To click the mouse at a defined location, say "touch &lt;location name&gt;".</li>
+<li>To right click the mouse at a defined location, say "touch right &lt;location name&gt;".</li>
+<li>To move the mouse to a touch location without clicking, say "touch move &lt;location name&gt;".</li>
 </ul>
 
 <h1>Person macros</h1>
