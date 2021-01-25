@@ -58,8 +58,36 @@ I have other utilities that can be used to define click locations relative to di
 </ul>
 
 <h1 id="PersonMacros">Person macros</h1>
+<p>
+Sometimes Dragon has trouble recognizing names.  To get around this, you can either define a word in the vocabulary for the name or you can use the Person Macros.  These macros let you create names and then specify a person by speaking their initials.
+</p>
+
+<h3>How to use</h3>
+<ul>
+<li>To add or remove a name to/from the directory, say "edit people".  A dialog box will appear which you can use to add or remove names.</li>
+<li>To type a person's name, say "person &lt;initials&gt;". For example, to type "John Doe", say "person JD".  If multiple people share the same initials, you will be prompted to pick one.</li>
+<li>To type a person's name preceded by a space character, say "person space &lt;initials&gt;".</li>
+</ul>
 
 <h1 id="PlaybackMacros">Record/playback commands macros</h1>
+<p>
+When doing repetitive tasks with voice, you can find yourself repeating the same commands over and over and over.  This feature lets you setup a small number of commands that you can then execute with a single command.  You can also repeat the commands a number of times with a single command.
+
+Caveat:  TIMING can become a hurdle with this feature.  Depending on what you are doing, it may take a few seconds for your computer to execute some commands.  You will have to add a delay after these commands long enough to allow the computer to respond before continuing on to the next command. You can spend a lot of time getting the timing right, so you need to decide if it is worth the time getting the recorded commands working right or just do it "manually" and repeat yourself a number of times.
+</p>
+
+<ul>
+<li>To "record" commands, say "record commands".  You will be prompted to type in the command.  You can either specify keystrokes to simulate or a spoken command to simulate.  Keystroke sequences are specified using DRAGON'S SendKeys notation (NOT Knowbrainer's which is different).  Spoken commands must be preceded with "Command:".  Enter one command or series of keystrokes and press ok.  You can optionally add another command or be done.  For example:</li>
+  <ul>
+    <li>SendKeys:{shift+down}{shift+end}{ctrl+c}</li>
+    <li>Command:line select elephant</li>
+  </ul>
+</ul>
+<li>To edit the current collection of commands as a single line of text, say "edit play commands".  TBD</li>
+<li>To play current recorded commands, say ""</li>
+<li>To repeat current recorded commands, say ""</li>
+<li>To stop executing commands, say ""</li>
+</ul>
 
 <h1 id="SingleCommands">Special single commands</h1>
 "run startup commands"
