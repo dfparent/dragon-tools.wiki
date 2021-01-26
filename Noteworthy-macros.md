@@ -93,6 +93,7 @@ Caveat:  TIMING can become a hurdle with this feature.  Depending on what you ar
 </ul>
 
 <h1 id="SingleCommands">Special single commands</h1>
+app
 "run startup commands"
 type
 dictate
