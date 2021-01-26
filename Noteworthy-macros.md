@@ -76,17 +76,19 @@ When doing repetitive tasks with voice, you can find yourself repeating the same
 Caveat:  TIMING can become a hurdle with this feature.  Depending on what you are doing, it may take a few seconds for your computer to execute some commands.  You will have to add a delay after these commands long enough to allow the computer to respond before continuing on to the next command. You can spend a lot of time getting the timing right, so you need to decide if it is worth the time getting the recorded commands working right or just do it "manually" and repeat yourself a number of times.
 </p>
 
+<h3>How to use</h3>
+
 <ul>
-<li>To "record" commands, say "record commands".  You will be prompted to type in the command.  You can either specify keystrokes to simulate or a spoken command to simulate.  Keystroke sequences are specified using DRAGON'S SendKeys notation (NOT Knowbrainer's which is different).  Spoken commands must be preceded with "Command:".  Enter one command or series of keystrokes and press ok.  You can optionally add another command or be done.  For example:</li>
+<li>To "record" commands, say "record commands".  You will be prompted on what to do.  "Recording" is actually typing in the commands you want to repeat, one command at a time.  You can either specify keystrokes or a spoken command to simulate.  Keystroke sequences are prefixed with "SendKeys:" and must be specified using DRAGON'S SendDragonKeys notation, NOT Knowbrainer's which is different (see <a href="https://www.nuance.com/products/help/dragon/dragon-for-pc/scriptref/Content/scrptref/sendkeys.htm">SendDragonKeys</a>). Spoken commands must be preceded with "Command:" and should be written just as they are said.  Sometimes, capitalization matters, so say the command and look at Dragon's recognition display if you are unsure.  You will enter one command or series of keystrokes at a time.  You will be prompted to add other commands if you wish.  Here are a couple example commands:</li>
   <ul>
     <li>SendKeys:{shift+down}{shift+end}{ctrl+c}</li>
     <li>Command:line select elephant</li>
   </ul>
-</ul>
-<li>To edit the current collection of commands as a single line of text, say "edit play commands".  TBD</li>
-<li>To play current recorded commands, say ""</li>
-<li>To repeat current recorded commands, say ""</li>
-<li>To stop executing commands, say ""</li>
+<li>To edit the currently saved collection of commands as a single line of text, say "edit play commands".  Each command is separated by semi colons and has its own delay value.  You can use this to tweak the commands without having to write everything out again.  If you are a power user, you can use this exclusively and skip the "record commands" command.</li>
+<li>To play current recorded commands, say "play commands".  Each of the saved commands will be executed with the indicated delays.</li>
+<li>To repeat current recorded commands, say "repeat commands &lt;n&gt; times".  This will repeat the recorded commands the number of times you indicate.</li>
+<li>To repeat the first of the recorded commands over and over again without stopping, say "repeat first command".  Say "stop commands" to stop repeating.</li>
+<li>To stop executing commands, say "stop commands".</li>
 </ul>
 
 <h1 id="SingleCommands">Special single commands</h1>
