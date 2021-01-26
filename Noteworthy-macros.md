@@ -2,7 +2,8 @@
 Usually, you can tell which macros are mine in which came originally with Knowbrainer by the capitalization of the command name. I usually keep my command names in all lowercase and Knowbrainer usually capitalizes the words and their commands.
 </p>
 <p>
-I have not (nor will I) document every macro I have made.  Many macros are simple enough that the command name should be self explanatory.  Some macros have some helpful information in the description which you can read when you edit the command.  There are more fancy macros or collections of macros that are worth mentioning, however.
+I have not (nor will I) document every macro I have made.  Many macros are simple enough that the command name should be self explanatory.  Some macros have some helpful information in the description which you can read when you edit the command.  There are more fancy macros or collections of macros that are worth mentioning, however, and I describe these below.  After reading this wiki, use the KB Sidebar to browse commands and see what's there. There are lots of convenient gems!
+
 </p>
 <a href="#LineMacros">Line Macros</a><br>
 <a href="#TouchMacros">Touch Macros</a><br>
