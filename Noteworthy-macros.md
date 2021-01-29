@@ -98,6 +98,7 @@ app
 type
 dictate
 big type
+repeat common command &lt;delay&gt;
 
 <h1 id="ForDevelopers">For Software Developers</h1>
 Static case
