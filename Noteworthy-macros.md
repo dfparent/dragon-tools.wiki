@@ -93,21 +93,48 @@ Caveat:  TIMING can become a hurdle with this feature.  Depending on what you ar
 </ul>
 
 <h1 id="SingleCommands">Special single commands</h1>
-app
-"run startup commands"
-type
-dictate
-big type
-repeat common command &lt;delay&gt;
+<h3>app Commands</h3>
+You can use the app commands to quickly and easily switch between open applications.  Dragon has a built in "switch" command, but I find these commands to be faster and easier to use.
+<ul>
+<li>app &lt;taskbar list&gt;: TBD</li>
+<li>app &lt;dictation&gt;: TBD</li>
+</ul>
+
+<h3>Typing Commands</h3>
+<ul>
+<li>type</li>
+<li>dictate</li>
+<li>big type</li>
+<li>var</li>
+</ul>
+
+<h3>Other interesting Commands</h3>
+<ul>
+<li>"run startup commands"</li>
+<li>repeat common command &lt;delay&gt;</li>
+</ul>
+
 
 <h1 id="ForDevelopers">For Software Developers</h1>
-Static case
-under case
-camel
-pascal
-hyphen case
-"code" macros
-"symbol"
-"dot"
-set coding language vb/c#
+
+<h3>Variable Names</h3>
+One major difficulty with coding with voice is the typing of variables and other symbols.  They do not make up normal English sentences, so Dragon does not know what to do with it.  These commands make it easier to dictate variable names using some common variable naming conventions.
+
+<ul>
+<li>Static case: tBD</li>
+<li>under case</li>
+<li>camel</li>
+<li>pascal</li>
+<li>hyphen case</li>
+</ul>
+
+<h3>Code Constructs</h3>
+Other aspects of code that can be tough to dictate are the various constructs that make up the language like "if" blocks, "method" blocks, etc. The below macros can make this easier.  Many of them make use of features in popular IDEs to make working with these blocks more predictable.
+
+<ul>
+<li>set coding language vb/c#</li>
+<li>"code" macros</li>
+<li>"symbol"</li>
+<li>"dot"</li>
+</ul>
 </table>
