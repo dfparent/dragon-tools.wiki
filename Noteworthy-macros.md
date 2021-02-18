@@ -112,6 +112,7 @@ You can use the app commands to quickly and easily switch between open applicati
 <ul>
 <li>"run startup commands"</li>
 <li>repeat common command &lt;delay&gt;</li>
+<li><strong>copy dictation box</strong>: Dragon's dictation box can sometimes take seconds to open which can seem like an eternity when you are dictating. A common reason for this slow down is because the "Copy" setting is turned on (this setting will copy the selected text into the dictation box).  If you turn this setting off by selecting "Do not Copy" in the Dictation Box Settings dialog (click the gear in the dictation box) you may find that the dictation box opens MUCH faster.  If so, by all means TURN IT OFF (you have to do this for each application, unfortunately) and if you want to copy the selected text into the dictation box, use the "copy dictation box" command which will do what you want but still faster than if you used the dictation box copy setting.  </li>
 </ul>
 
 
