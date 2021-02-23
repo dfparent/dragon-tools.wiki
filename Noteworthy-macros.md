@@ -9,6 +9,7 @@ I have not (nor will I) document every macro I have made.  Many macros are simpl
 <a href="#TouchMacros">Touch Macros</a><br>
 <a href="#PersonMacros">Person Macros</a><br>
 <a href="#PlaybackMacros">Record/Playback Commands Macros</a><br>
+<a href="#FolderNavMacros">Folder Navigation Macros</a><br>
 <a href="#SingleCommands">Special Single Commands</a><br>
 <a href="#ForDevelopers">For Software Developers</a><br>
 </p>
@@ -90,6 +91,19 @@ Caveat:  TIMING can become a hurdle with this feature.  Depending on what you ar
 <li>To repeat current recorded commands, say "repeat commands &lt;n&gt; times".  This will repeat the recorded commands the number of times you indicate.</li>
 <li>To repeat the first of the recorded commands over and over again without stopping, say "repeat first command".  Say "stop commands" to stop repeating.</li>
 <li>To stop executing commands, say "stop commands".</li>
+</ul>
+
+
+<h1 id="FolderNavMacros">Folder Navigation Macros</h1>
+TBD:  dialog boxes and Windows Explorer equivalents
+<p>
+
+</p>
+
+<h3>How to use</h3>
+
+<ul>
+<li></li>
 </ul>
 
 <h1 id="SingleCommands">Special single commands</h1>
