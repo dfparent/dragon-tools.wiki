@@ -112,6 +112,7 @@ You can use the app commands to quickly and easily switch between open applicati
 <ul>
 <li>app &lt;taskbar list&gt;: TBD</li>
 <li>app &lt;dictation&gt;: TBD</li>
+<li>fix start menu: TBD</li>
 </ul>
 
 <h3>Typing Commands</h3>
