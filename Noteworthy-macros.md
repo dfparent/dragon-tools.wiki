@@ -95,7 +95,7 @@ Caveat:  TIMING can become a hurdle with this feature.  Depending on what you ar
 
 
 <h1 id="FolderNavMacros">Folder Navigation Macros</h1>
-TBD:  dialog boxes and Windows Explorer equivalents
+TBD:  dialog boxes and Windows Explorer equivalents.  Save frequently used folders in paths data files.
 <p>
 
 </p>
