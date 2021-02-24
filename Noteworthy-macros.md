@@ -23,6 +23,7 @@ These macros give you some rudimentary functionality to select and modify text i
 <h3>How to use</h3>
 <ul>
 <li>To select text, say "line select &lt;text&gt;"</li>
+<li>To select a range of text, say "line select &lt;from text&gt; through &lt;to text&gt;".  For example, to select "quick brown fox" in "The quick brown fox jumped over the lazy dogs", say "line select quick through fox".</li>
 <li>To select the nth occurrence of some text in the line, say "line select &lt;first/second/etc&gt; &lt;text&gt;"</li>
 <li>To select text between punctuation, say "line between &lt;punctuation&gt;</li>
 <li>To select the nth occurrence of text between punctuation, say "line between &lt;first/second/etc&gt; &lt;punctuation&gt;</li>
