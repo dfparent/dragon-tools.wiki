@@ -96,16 +96,24 @@ Caveat:  TIMING can become a hurdle with this feature.  Depending on what you ar
 
 
 <h1 id="FolderNavMacros">Folder Navigation Macros</h1>
-TBD:  dialog boxes and Windows Explorer equivalents.  Save frequently used folders in paths data files.
 <p>
-
+These macros make it easy to quickly switch to saved folders or navigate to parent folders or subfolders in both the various files and chooser dialogue boxes as well as the Windows Explorer.  There is a set of "Global" macros that handle the file chooser dialogue boxes and a mirror set of Windows Explorer application macros for use in Windows Explorer.  
 </p>
 
 <h3>How to use</h3>
 
 <ul>
-<li></li>
+<li>To jump to a saved folder location, say "folder &lt;folder nickname&gt;".  You define these saved folder locations in the paths.txt and paths-&lt;machine name&gt;.txt files in the Data folder.  The name you give the path in these data files is what you say in the folder command.</li>
+<li>To give the left-hand side of the window the focus (i.e., the folder tree) say "left side".</li>
+<li>To give the right-hand side of the window the focus (i.e., the file list) say "right side".</li>
+<li>To select a particular file or folder, say "file &lt;file/folder name&gt;" where &lt;file/folder name&gt; is the first word or two in the file name.  You can also select the nth item in the list by saying "file &lt;n&gt;"</li>
+<li>To execute the default action of particular file or folder, say "sub &lt;file/folder name&gt;" where &lt;file/folder name&gt; is the first word or two in the item name.  This will have the effect of opening the selected file or navigating into the selected subfolder.  You can also execute the nth item in the list by saying "sub &lt;n&gt;"</li>
+<li>To go up to the parent folder, say "go up".  To go up multiple levels say "go up &lt;n&gt;" where N is the number of levels.</li>
 </ul>
+
+<p>
+There are many other macros that you can use, but these are probably the ones I use the most.
+</p>
 
 <h1 id="SingleCommands">Special single commands</h1>
 <h3>app Commands</h3>
