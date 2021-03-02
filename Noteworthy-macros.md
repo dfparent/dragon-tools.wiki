@@ -1,5 +1,5 @@
 <p>
-Usually, you can tell which macros are mine in which came originally with Knowbrainer by the capitalization of the command name. I usually keep my command names in all lowercase and Knowbrainer usually capitalizes the words and their commands.
+Usually, you can tell which macros are mine and which came originally with Knowbrainer by the capitalization of the command name. I usually keep my command names in all lowercase and Knowbrainer usually capitalizes the words and their commands.
 </p>
 <p>
 I have not (nor will I) document every macro I have made.  Many macros are simple enough that the command name should be self explanatory.  Some macros have some helpful information in the description which you can read when you edit the command.  There are more fancy macros or collections of macros that are worth mentioning, however, and I describe these below.  After reading this wiki, use the KB Sidebar to browse commands and see what's there. There are lots of convenient gems!
@@ -119,7 +119,13 @@ There are many other macros that you can use, but these are probably the ones I 
 <h3>app Commands</h3>
 You can use the app commands to quickly and easily switch between open applications.  Dragon has a built in "switch" command, but I find these commands to be faster and easier to use.
 <ul>
-<li>app &lt;taskbar list&gt;: TBD</li>
+<li>app &lt;taskbar list&gt;: Windows has shortcuts that allow you to quickly switch to the first 10 applications pinned to the taskbar.  This macro takes advantage of this Windows shortcut, but to get it to work properly you need to customize it in 2 places:  the taskbar_apps list and the apps-&lt;machine name&gt;.txt file. 
+    <ul>
+    <li>taskbar_apps list:  this is a KnowBrainer list that increases the likelihood that Dragon will properly interpret your command since it gives it a limited number of options to choose from.  You need to edit any command and then click on "Edit Name" or "Add List".  In the list of lists, find taskbar_apps and add nicknames for the applications you have pinned on the taskbar (if they are not already there). Save the list and save the command. 
+ Note that this command only works on the 10 leftmost pinned applications on the taskbar. </li>
+    <li>apps-&lt;machine name&gt;.txt:  This list allows you to customize the POSITION of the applications on your taskbar.  If you use your commands on both your home and work computers, you will likely have 2 separate app files for the two computers.  Make sure that you provide entries for each pinned application and the order of the application on the taskbar.  Note that you can provide multiple entries for the same application if you have multiple nicknames for your apps.  Just make sure that each phrase you provide on the left-hand side of the equal sign is also present in the taskbar_apps list.  It's a little kludgy, I know but once you get it set up it works great.  </li>
+    </ul>
+</li>
 <li>app &lt;dictation&gt;: TBD</li>
 <li>fix start menu: TBD</li>
 </ul>
