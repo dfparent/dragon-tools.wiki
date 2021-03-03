@@ -76,22 +76,30 @@ Sometimes Dragon has trouble recognizing names.  To get around this, you can eit
 <p>
 When doing repetitive tasks with voice, you can find yourself repeating the same commands over and over and over.  This feature lets you setup a small number of commands that you can then execute with a single command.  You can also repeat the commands a number of times with a single command.
 
-Caveat:  TIMING can become a hurdle with this feature.  Depending on what you are doing, it may take a few seconds for your computer to execute some commands.  You will have to add a delay after these commands long enough to allow the computer to respond before continuing on to the next command. You can spend a lot of time getting the timing right, so you need to decide if it is worth the time getting the recorded commands working right or just do it "manually" and repeat yourself a number of times.
+Caveat:  TIMING can become a hurdle with this feature.  Depending on what you are doing, it may take a few seconds for your computer to execute some commands.  You will have to add a delay after these commands long enough to allow the computer to respond before continuing on to the next command. You can spend a non-trivial amount of time getting the timing right, so you need to decide if it is worth the time getting the recorded commands working right or just do it "manually" and repeat yourself a number of times.  When you have to repeat something many times, this can be a true time (and voice/wrist) saver.
 </p>
 
 <h3>How to use</h3>
 
 <ul>
-<li>To "record" commands, say "record commands".  You will be prompted on what to do.  "Recording" is actually typing in the commands you want to repeat, one command at a time.  You can either specify keystrokes or a spoken command to simulate.  Keystroke sequences are prefixed with "SendKeys:" and must be specified using DRAGON'S SendDragonKeys notation, NOT Knowbrainer's which is different (see <a href="https://www.nuance.com/products/help/dragon/dragon-for-pc/scriptref/Content/scrptref/sendkeys.htm">SendDragonKeys</a>). Spoken commands must be preceded with "Command:" and should be written just as they are said.  Sometimes, capitalization matters, so say the command and look at Dragon's recognition display if you are unsure.  You will enter one command or series of keystrokes at a time.  You will be prompted to add other commands if you wish.  Here are a couple example commands:</li>
-  <ul>
-    <li>SendKeys:{shift+down}{shift+end}{ctrl+c}</li>
-    <li>Command:line select elephant</li>
-  </ul>
-<li>To edit the currently saved collection of commands as a single line of text, say "edit play commands".  Each command is separated by semi colons and has its own delay value.  You can use this to tweak the commands without having to write everything out again.  If you are a power user, you can use this exclusively and skip the "record commands" command.</li>
-<li>To play current recorded commands, say "play commands".  Each of the saved commands will be executed with the indicated delays.</li>
-<li>To repeat current recorded commands, say "repeat commands &lt;n&gt; times".  This will repeat the recorded commands the number of times you indicate.</li>
+<li>To "record" commands, say "record commands".  You will be prompted on what to do.  
+    <ul>
+    <li>"Recording" is actually typing in the commands you want to repeat in a dialog box, one command at a time.</li>
+    <li>Note that since these dialog boxes are displayed by a running macro, you can't use your normal KB dictation macros like "type" and "dictate".  You can, however, use a "key" Dragon command to print keys. (It's confusing, I know.) </li>
+    <li>You can either specify keystrokes or a spoken command to simulate.  Keystroke sequences are prefixed with "SendKeys:" and must be specified using DRAGON'S SendDragonKeys notation, NOT Knowbrainer's which is different (see <a href="https://www.nuance.com/products/help/dragon/dragon-for-pc/scriptref/Content/scrptref/sendkeys.htm">SendDragonKeys</a>).  Some keystrokes need to be prefixed with "SendSystemKeys", e.g. {alt+tab}.  Spoken commands must be preceded with "Command:" and should be written just as they are said.  Sometimes, capitalization matters, so say the command and look at Dragon's result box if you are unsure.</li>
+        <ul>
+        <li>SendKeys:{shift+down}{shift+end}{ctrl+c}</li>
+        <li>SendSystemKeys:{alt+tab}</li>
+        <li>Command:line select elephant</li>
+        </ul>
+    <li>You will enter one command or series of keystrokes at a time.  You will be prompted to add other commands if you wish.  </li>
+    <li>Commands are stored in the registry, so you don't have to re-record the same commands between Dragon sessions.</li>
+    </ul>
+<li>To edit the currently saved collection of commands as a single line of text, say "edit play commands".  Each command is separated by semi colons and has its own delay value.  You can use this to tweak the commands without having to write everything out again.  This is also what you must do if you want to customize the delay between commands. If you are a power user, you can use this exclusively and skip the "record commands" command (but even I don't do that).</li>
+<li>To play the currently recorded commands, say "play commands".  Each of the saved commands will be executed with the indicated delays.</li>
+<li>To repeat the currently recorded commands, say "repeat commands &lt;n&gt; times".  This will repeat the recorded commands the number of times you indicate.</li>
 <li>To repeat the first of the recorded commands over and over again without stopping, say "repeat first command".  Say "stop commands" to stop repeating.</li>
-<li>To stop executing commands, say "stop commands".</li>
+<li>To stop executing commands, say "stop commands".  This can be especially useful when repeating commands that have gone haywire.</li>
 </ul>
 
 
