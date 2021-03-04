@@ -140,11 +140,11 @@ You can use the app commands to quickly and easily switch between open applicati
 </ul>
 
 <h3>Typing Commands</h3>
+Usually, to type some text you just need to say it in a text field and Dragon will type it for you.  There are times however, when for some reason Dragon does not listen.  There are also times when you need to type acronyms or codes that don't make up words and Dragon doesn't have the faintest idea what to do with what you're saying.  You can use the spell dialog box but it's slow.  To deal with these situations, I have added the following handy macros:
 <ul>
-<li>type</li>
-<li>dictate</li>
-<li>big type</li>
-<li>var</li>
+<li><b>dictate</b>:  This will type exactly what you say like you normally dictate in those situations where Dragon chooses not to listen to you.  No matter what text field you're in, this macro will print what you say.  In addition, sometimes you want to say things that sound like commands to Dragon.  This can happen when we have commands that have &lt;dictation&gt; in them.  For example, I have a "start" command that lets you start any application.  So if I say "start me up" it will try to find the "me up" application in the start menu.  If I'm just trying to say "start me up" I can use the dictation macro and say "dictate start me up" and it will print "start me up" and not try to start the "me up" application.</li>
+<li><b>type</b>:  This command can be used to spell things out.  It is much more convenient than the Dragon spell window because you can mix letters with words and it does the right thing.  It will print out what you say in all lowercase with no spaces.  You can say letters either by name or phonetically (e.g., "a" or "alpha") and it will type just that letter.  This can be very handy for spelling out filenames or other technical information.  If you want to include any uppercase letters, you have to say the word "upper".  If you want to add a space character, say "space" not "space bar".  Here's an example: saying "type upper my favorite recipies space alpha b charlie" will print "Myfavoriterecipes abc".  </li>
+<li><b>big type</b>: the "big-type" macro is similar to the "type" macro except that it types everything in uppercase.  This can be handy when dictating acronyms with more than 3 letters.  Usually Dragon handles 3 letter acronyms pretty well, but 4 letter acronyms – not so much.  Use the keyword "space" not "space bar" to add a space.  For example, say "big type my underscore dog space has underscore fleas" will print "MY_DOG HAS_FLEAS".</li>
 </ul>
 
 <h3>Other interesting Commands</h3>
