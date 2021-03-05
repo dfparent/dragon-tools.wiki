@@ -149,8 +149,8 @@ Usually, to type some text you just need to say it in a text field and Dragon wi
 
 <h3>Other interesting Commands</h3>
 <ul>
-<li>"run startup commands"</li>
-<li>repeat common command &lt;delay&gt;</li>
+<li><b>run startup commands</b>: Executes a series of commands that I like to do every time I restart Dragon.  This includes things like disabling the word add-in, disabling the Excel add-in, starting the window highlight program, starting the flags program, etc. You can modify the macro to add your own steps as needed.  </li>
+<li><b>repeat &lt;common command&gt;</b>: Repeats a single common command like "down 1" or "page up".  You can pick from any of the commands in the common_command list (or add your own).  You will be prompted for the delay between each command execution.  Say "stop commands" to stop repeating.  </li>
 <li><strong>copy dictation box</strong>: Dragon's dictation box can sometimes take seconds to open which can seem like an eternity when you are dictating. A common reason for this slow down is because the "Copy" setting is turned on (this setting will copy the selected text into the dictation box).  If you turn this setting off by selecting "Do not Copy" in the Dictation Box Settings dialog (click the gear in the dictation box) you may find that the dictation box opens MUCH faster.  If so, by all means TURN IT OFF (you have to do this for each application, unfortunately) and if you want to copy the selected text into the dictation box, use the "copy dictation box" command which will do what you want but still faster than if you used the dictation box copy setting.  </li>
 </ul>
 
