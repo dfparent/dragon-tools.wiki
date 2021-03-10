@@ -158,15 +158,16 @@ Usually, to type some text you just need to say it in a text field and Dragon wi
 <h1 id="ForDevelopers">For Software Developers</h1>
 
 <h3>Variable Names</h3>
-One major difficulty with coding with voice is the typing of variables and other symbols.  They do not make up normal English sentences, so Dragon does not know what to do with it.  These commands make it easier to dictate variable names using some common variable naming conventions.
+<p>One major difficulty with coding with voice is the typing of variables and other symbols.  They do not make up normal English sentences, so Dragon does not know what to do with it.  These commands make it easier to dictate variable names using some common variable naming conventions.</p>
 
-<ul>
-<li>Static case: tBD</li>
-<li>under case</li>
-<li>camel</li>
-<li>pascal</li>
-<li>hyphen case</li>
-</ul>
+<table>
+<tr><td><b>Command</b></td><td><b>Description</b></td><td><b>Say this…</b></td><td><b>...to print this</b></td></tr>
+<tr><td>static case</td><td>all uppercase words separated by underscores</td><td>static case this is static case text</td><td>THIS_IS_STATIC_CASE_TEXT</td></tr>
+<tr><td>under case</td><td>all lowercase words separated by underscores</td><td>under case this is under case text</td><td>this_is_under_case_text</td></tr>
+<tr><td>camel</td><td>Initial word not capitalized, subsequent words with initial caps, no spaces</td><td>camel this is camel case text</td><td>thisIsCamelCaseText</td></tr>
+<tr><td>pascal</td><td>All words with initial caps, no spaces</td><td>pascal this is Pascal case text</td><td>ThisIsPascalCaseText</td></tr>
+<tr><td>hyphen case</td><td>all lowercase words separated by hyphens</td><td>hyphen case this is hyphen case text</td><td>this-is-hyphen-case-text</td></tr>
+</table>
 
 <h3>Code Constructs</h3>
 Other aspects of code that can be tough to dictate are the various constructs that make up the language like "if" blocks, "method" blocks, etc. The below macros can make this easier.  Many of them make use of features in popular IDEs to make working with these blocks more predictable.
