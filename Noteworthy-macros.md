@@ -173,9 +173,17 @@ Usually, to type some text you just need to say it in a text field and Dragon wi
 Other aspects of code that can be tough to dictate are the various constructs that make up the language like "if" blocks, "method" blocks, etc. The below macros can make this easier.  Many of them make use of features in popular IDEs to make working with these blocks more predictable.
 
 <ul>
-<li>set coding language vb/c#</li>
-<li>"code" macros</li>
-<li>"symbol"</li>
-<li>"dot"</li>
+<li>"code" macros: There are a large number of macros that begin with the word "code" that come with KnowBrainer.  These are mostly geared towards dictating KnowBrainer macros by voice.  In addition to these built in KnowBrainer macros, I have added a collection of "code" macros as well.  These macros let you do these kinds of things:
+    <ul>
+        <li>Type code blocks:  For example, say "code if block" to print an empty if block.  There are macros for the most common code structures.</li>
+        <li>Type procedure blocks:  You can specify a new procedure block and give it a scope and name.  For example, say "public sub Hello world" to create a skeleton "HelloWorld" public sub routine/method.</li>
+        <li>Type declaration statements:  declare a new private class member or variable</li>
+        <li>Type code fragments:  Logical operators, simple arithmetic phrases, common constructs like return statements, array indexes, generic angle brackets, empty parentheses, empty strings, etc.</li>
+    </ul>
+Be sure to peruse the "code" macros to familiarize yourself with what's available.
+</li>
+<li>set coding language vb/c#: As you may have already realized, each language will have a different syntax for the various code blocks discussed above.  Currently, my macros support Visual Basic and C# constructs.  You can switch back and forth between these 2 languages by using the "set coding language" macro.  The current setting is remembered until you use it again.  Just say "set coding language VB" or "set coding language C sharp".  The macros know when you are in the KnowBrainer editor and should automatically use Visual Basic there.</li>
+<li>"symbol":  I use these macros all the time to type symbol names.  The macros depend on IDE code completion features.  Just say "symbol &lt;beginning of a symbol&gt;" and the macro will type the beginning of the symbol and display the code completion box where you can say "tab", "down 2 tab", "dot &lt;dictation&gt;", "type open paren", etc. to complete the symbol and start the next construct.  You can either say "symbol" followed by a word or two or you can start spelling the symbol using the phonetic alphabet.</li>
+<li>"dot": This is another one of my favorite macros when writing in object-oriented languages.  Just say "dot" followed by a couple of words and the macro will print the dot character which in many IDs will show the code completion box.  It will then type out what you said to highlight similar symbols.  Like with the "symbol" macros, you can then use other macros to select the right option and continue to the next code construct.</li>
 </ul>
 </table>
