@@ -18,11 +18,15 @@ Built in macros
 <li>bottom grid</li>
 <li>center grid</li>
 </ul>
+
+It is that separate application that runs on top of your application, so you can actually toggle away from the grid.  If this happens, simply toggle back to the grid.
+
 Grid commands
 <ul>
 <li>Left, right, double click.  Move, drag/drop.</li>
 <li>Change row height, column width</li>
 <li>getting help (bring up a grid and press F1)</li>
+<li>closing the grid</li>
 </ul>
 
 <h1>Configuring a custom grid setup</h1>
