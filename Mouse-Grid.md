@@ -14,7 +14,7 @@
 There are macros that lets you use the grid "out-of-the-box" in some standard arrangements.
 <table>
 <tr><td>Say this command</td><td>to display the grid this way</td></tr>
-<tr><td>client grid</td><tr><td>displays a grid that covers the client area of the currently active application</td></tr>
+<tr><td>client grid</td><td>displays a grid that covers the client area of the currently active application</td></tr>
 <tr><td>left grid</td><td>displays a grid that covers the left side of the currently active application</td></tr>
 <tr><td>right grid</td><td>displays a grid that covers the right side of the currently active application</td></tr>
 <tr><td>top grid</td><td>displays a grid that covers the top side of the currently active application</td></tr>
