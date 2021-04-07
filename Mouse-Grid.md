@@ -5,6 +5,8 @@
 <li>has customizable row height and column width</li>
 <li>you can place the grid in a customized location and size either relative to the screen or relative to an application window.</li>
 <li>You can do everything in the application using the keyboard so it is perfectly suited for controlling via macros.</li>
+<li>make the grid "sticky".  Usually wins use the grid it disappears.  You can configure it to stay up after you use it.</li>
+<li> custom opacity</li>
 </ul>
 </p>
 
