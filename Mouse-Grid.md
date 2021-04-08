@@ -11,9 +11,9 @@
 </p>
 
 <h1>How to use the grid</h1>
-There are macros that lets you use the grid "out-of-the-box" in some standard arrangements.
+<p>There are macros that lets you use the grid "out-of-the-box" in some standard arrangements.</p>
 <table>
-<tr><td>Say this command</td><td>to display the grid this way</td></tr>
+<tr><td><b>Say this command</b></td><td><b>to display the grid this way</b></td></tr>
 <tr><td>client grid</td><td>displays a grid that covers the client area of the currently active application</td></tr>
 <tr><td>left grid</td><td>displays a grid that covers the left side of the currently active application</td></tr>
 <tr><td>right grid</td><td>displays a grid that covers the right side of the currently active application</td></tr>
@@ -26,13 +26,21 @@ The grid displays as a separate application on top of the currently active appli
 
 Since it is a separate application, it is possible to switch to another application and leave the grid application running.  Not that this is desirable, but in the event that happens, you can simply return back to the grid application as you would any other application.  Note that the grid application will apply mouse clicks to whatever happens to be beneath it.  With the right combination of toggling, you could end up with the grid application on top of a different application.  If you then use the grid to click the mouse, it will click whatever application happens to be beneath it.
 
-Grid commands
-<ul>
-<li>Left, right, double click.  Move, drag/drop.</li>
-<li>Change row height, column width</li>
-<li>getting help (bring up a grid and press F1)</li>
-<li>closing the grid</li>
-</ul>
+<h2>Grid commands</h2>
+<p>Once the grid is displayed, you can control the mouse using macros written for the mouse grid application.  You specify a mouse location by stating the row number followed by the column number of the target cell in the grid.  The row and column numbers can be found along the edge of the grid.  See the table below for details.</p>
+
+<table>
+<tr><td><b>To do this…</b></td><td><b>… Say this</b></td><td><b>Keyboard equivalent</b></td></tr>
+<tr><td>Left click</td><td>&lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;s</td></tr>
+<tr><td>Right click</td><td>right click &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;t
+<tr><td>Double-click</td><td>double click &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;d
+<tr><td>Move the mouse</td><td>move &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;m
+<tr><td>Drag/drop</td><td>drag &lt;row number&gt; by &lt;column number&gt;<br>drop &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;f (drag from)<br>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;g (go drag)<br>Also, ctrl+g for ctrl-drag and shift+g for shift-drag</td></tr>
+<tr><td>Change row height</td><td>
+<tr><td>Change column width</td><td>
+<tr><td>Get help</td><td>
+<tr><td>Closing the grid without doing any mouse action</td><td>
+</table>
 
 <h1>Configuring a custom grid setup</h1>
 Set grid
