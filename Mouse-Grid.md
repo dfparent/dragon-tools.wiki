@@ -43,6 +43,21 @@ Since it is a separate application, it is possible to switch to another applicat
 <tr><td>Close the grid without doing any mouse action</td><td>close</td><td>x</td></tr>
 </table>
 
-<h1>Configuring a custom grid setup</h1>
-Set grid
-Writing the macro
+<h1>Configuring a custom grid</h1>
+<p>
+In addition to using the built in macros, you can create your own macros and customize the size, position and other features of the grid to suit your needs.  The process of doing this is:
+<ul>
+<li>Start the grid in "set" mode.  Do this by saying "set grid".  The grid application starts a bit transparent with a title bar and a menubar.  You can drag the grid application around in this mode, resize it, and use the menu items to set various options.  Press F1 for more help.</li>
+<li>Position and size the grid as desired</li>
+<li>Choose attributes such as stickiness, opacity, screen/client coordinates</li>
+<li>Use the grid application to copy the command line parameters needed to run the grid with the desired settings.</li>
+<li>Create a new macro using the functions in grid.bas to run the grid with your copied command line parameters.  Here is an example macro:<br>
+<pre>
+'#Uses "C:\Users\KnowBrainer\CommonModules\grid.bas"
+Sub Main
+    ShowClientGridByString("--width 837 --height 786 --location-x 1040 --location-y 148 ")
+End Sub
+</pre>
+</li>
+</ul>
+</p>
