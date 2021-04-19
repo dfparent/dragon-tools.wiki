@@ -36,10 +36,11 @@ Since it is a separate application, it is possible to switch to another applicat
 <tr><td>Double-click</td><td>double click &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;d
 <tr><td>Move the mouse</td><td>move &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;m
 <tr><td>Drag/drop</td><td>drag &lt;row number&gt; by &lt;column number&gt;<br>drop &lt;row number&gt; by &lt;column number&gt;</td><td>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;f (drag from)<br>r&lt;row number&gt;&lt;enter&gt;c&lt;column number&gt;&lt;enter&gt;g (go drag)<br>Also, ctrl+g for ctrl-drag and shift+g for shift-drag</td></tr>
-<tr><td>Change row height</td><td>
-<tr><td>Change column width</td><td>
-<tr><td>Get help</td><td>
-<tr><td>Closing the grid without doing any mouse action</td><td>
+<tr><td>Get help</td><td>help</td><td>F1</td></tr>
+<tr><td>Make the grid "sticky" (i.e. it reappears after you use it)</td><td>sticky</td><td>y</td></tr>
+<tr><td>Change row height</td><td></td><td>up / down arrows</td></tr>
+<tr><td>Change column width</td><td></td><td>left / right arrows</td></tr>
+<tr><td>Close the grid without doing any mouse action</td><td>close</td><td>x</td></tr>
 </table>
 
 <h1>Configuring a custom grid setup</h1>
