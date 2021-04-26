@@ -2,7 +2,7 @@
 KnowBrainer has a built in "display numbers" feature that will display a bunch of numbers overlayed on top of the UI elements of the current application.  You say the number of the UI element that you want to click and the feature will click the mouse.  It supports left click, right click and double-click.
 </p>
 <p>
-The "Click by Numbers" application that I built adds in a little bit of functionality on top of that.  Below is a list of features in Click by Numbers.  You can configure each of these differently for particular applications or set them as "defaults" which will apply to any application that does not have application-specific settings.
+The "Click by Numbers" application that I built adds in functionality on top of that and in some cases may perform faster.  Below is a list of features in Click by Numbers.  You can configure each of these differently for particular applications or set them as "defaults" which will apply to any application that does not have application-specific settings.
 
 <ul>
 <li>Configure the tool to display flags when initially switching to another application (by default it does not initially display the flags).</li>
