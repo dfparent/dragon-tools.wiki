@@ -13,9 +13,11 @@ automatic startup
 <h1>What data files are available out-of-the-box?</h1>
 data files and the macros that use them.
 Folder command, person command, path command, menu command, snippet command, URL command, etc.
-After changing data files, say  "refresh memroy"
 
-<h1>How do I create my own dictionaries?</h1>
+<h1>How do I change data files or create my own dictionaries?</h1>
 Data file
 cache.bas
+After changing data files, say  "refresh memroy"
+References to other data items/dictionaries.
 Be sure to "refresh memory"
+
