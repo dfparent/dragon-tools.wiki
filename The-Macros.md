@@ -18,8 +18,4 @@ For example, here is the body of a simple macro in my collection called "center 
 This macro repositions the mouse pointer at the center of the currently active window.  The actual macro code is included with a "'#Uses" directive that points to a Visual Basic file at C:\Users\KnowBrainer\CommonModules\mouse.bas.  Inside that file is a VB subroutine called CenterMouseOnActiveWindow which contains all the code needed to reposition the mouse at the center of the active window.  If this macro ever gets lost by KB, all of the complicated logic will still be in mouse.bas and I only need to recreate the above 4 lines of code to get the macro working again.
 </p>
 
-<h2>Storing values</h2>
-One of the tools in my collection (Memory For Macros) allows you to store values in memory and/or save them in between dictation sessions.
-
-TBD...
 
