@@ -54,7 +54,7 @@ The data that is loaded by Memory For Macros via the cache.bas functions is foun
 <tr><td>urls-&lt;machine name&gt;.txt</td><td>Defines URLs for use on a particular PC.</td></tr>
 </table>
 
-<h1>How do I change data files or create my own dictionaries?</h1>
+<h1>How do I change data files?</h1>
 <p>
 For most types of data, you can manually edit the data files (described above) and then reload the Memory for Macros application by saying "reload memory".  This will cause the changes to be reloaded into memory.
 </p>
@@ -91,4 +91,10 @@ tests=C:\Tests
 </pre>
 </p>
 
+<h1>How do I add my own dictionaries?</h1>
+<p>
+To create your own dictionaries you need to:
 
+<ul>
+<li>Create a new data file 
+</ul>
