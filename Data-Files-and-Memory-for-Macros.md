@@ -96,5 +96,9 @@ tests=C:\Tests
 To create your own dictionaries you need to:
 
 <ul>
-<li>Create a new data file 
+<li>Create a new data file following the guidelines described above.</li>
+<li>Make sure there are no other dictionaries using the new dictionary name.</li>
+<li>Modify the LoadCache() method in cache.bas to load your new dictionary, creating module level variables as necessary.</li>
+<li>Create helper function(s) to provide easy access to your new dictionary, following the example of existing helper functions.</li>
+<li>Optionally create a separate bas file to provide additional helper functions to access your dictionary as needed.  Additional code files make it easier to see what functions should be used when importing into macros.</li>
 </ul>
