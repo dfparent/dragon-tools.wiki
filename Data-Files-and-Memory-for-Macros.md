@@ -55,12 +55,40 @@ The data that is loaded by Memory For Macros via the cache.bas functions is foun
 </table>
 
 <h1>How do I change data files or create my own dictionaries?</h1>
-Data file
-cache.bas
-After changing data files, say  "refresh memroy"
-References to other data items/dictionaries.
-Be sure to "refresh memory"
-automatic startup
-"refresh memory"
-"unload memory"
+<p>
+For most types of data, you can manually edit the data files (described above) and then reload the Memory for Macros application by saying "reload memory".  This will cause the changes to be reloaded into memory.
+</p>
+<p>
+Some types of data can be modified using macros.  The "touch-locations" data should be modified using the "touch" macros.  The "person" data can also be modified using the "manage people" command.
+</p>
+
+The files follow the Windows "INI" format:
+<ul>
+<li>Comment lines start with a ;</li>
+<li>Dictionaries are defined using INI file sections which are demarked with square brackets containing the dictionary name.  Dictionary names must be unique across all dictionaries.  You can access the dictionary from Memory for Macros using this name.</li>
+<li>You can define multiple dictionaries per file.</li>
+<li>Dictionary entries are defined on a single line consisting of the entry name, an equal sign, and one or more entry values separated by commas.  NOTE:  make sure there are no extra spaces on either side of the equal sign.  The spaces will be considered to be part of the entry name or entry value.</li>
+<li>Each entry can contain either a single value or multiple values separated by commas.</li>
+<li>Any dictionary entry can include a reference to the value of another dictionary entry.  You specify the reference using ${...} notation.  To reference an entry within the same dictionary, include the entry name within the curly braces, e.g., ${another entry}.  To reference an entry in a different dictionary, include the dictionary name, a colon, and the entry name within the curly braces, e.g., ${another dictionary:another entry}.</li>
+<li>When referring to an entry with multiple values, the first value will be used.</li>
+</ul>
+
+<p>
+For example:
+<pre>
+; This is a comment line
+; The comment header block at the top of the page will be retained when modifying the file in real time using the Memory For Macros.  The comment header block ends on the first non-comment line.
+; Comments anywhere else in the file will be lost when modifying the data file in real time using Memory for Macros.
+<br>
+[paths]
+documents=C:\Users\Doug\Documents
+videos=C:\Users\Doug\Videos
+taxes=${documents}\Taxes
+
+[my dictionary]
+my folder=${paths:documents}\My Folder
+tests=C:\Tests
+</pre>
+</p>
+
 
