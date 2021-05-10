@@ -42,14 +42,14 @@ The data that is loaded by Memory For Macros via the cache.bas functions is foun
 
 <table>
 <tr><td><b>Data File</b></td><td><b>Description</b></td></tr>
-<tr><td>apps-&lt;machine name&gt;.txt</td><td>Contains definitions of the apps pinned to the taskbar.  For use with the "app" macros.  NOTE:  for these macros to work, the names of the apps must be defined in the taskbar_apps list.  See TBD for details.</td></tr>
+<tr><td>apps-&lt;machine name&gt;.txt</td><td>Contains definitions of the apps pinned to the taskbar.  For use with the "app" macros.  NOTE:  for these macros to work, the names of the apps must be defined in the taskbar_apps list.  See [[Special Single Commands|Noteworthy-macros#SingleCommands]] for details.</td></tr>
 <tr><td>menus.txt</td><td>Defines menu shortcuts for use with the "menu" command.</td></tr>
 <tr><td>paths.txt</td><td>Defines paths for use with the "path" command or "folder" commands.  Is used in many other macros as well.</td></tr>
 <tr><td>paths-&lt;machine name&gt;.txt</td><td>Same as paths.txt, but only for a specific PC.</td></tr>
-<tr><td>people.txt</td><td>For use with the "person" macro.  See TBD for details.</td></tr>
+<tr><td>people.txt</td><td>For use with the "person" macro.  See [[Person Macros|Noteworthy-macros#PersonMacros]] for details.</td></tr>
 <tr><td>settings.txt</td><td>Used by other macros to access special settings.</td></tr>
 <tr><td>snippets.txt</td><td>Defines frequently used text snippets for use with the "snippet" macro.</td></tr>
-<tr><td>touch-locations-&lt;process name&gt;.txt</td><td>Used in conjunction with the "touch" macros.  These files are normally populated using macros, not by editing by hand.  See TBD for details.</td></tr>
+<tr><td>touch-locations-&lt;process name&gt;.txt</td><td>Used in conjunction with the "touch" macros.  These files are normally populated using macros, not by editing by hand.  See [[Touch Macros|Noteworthy-macros#TouchMacros]] for details.</td></tr>
 <tr><td>urls.txt</td><td>Defines common URLs for use with various browser-specific macros.</td></tr>
 <tr><td>urls-&lt;machine name&gt;.txt</td><td>Defines URLs for use on a particular PC.</td></tr>
 </table>
