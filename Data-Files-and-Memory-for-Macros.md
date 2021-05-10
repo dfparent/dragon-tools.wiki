@@ -11,9 +11,29 @@ This is very powerful functionality that can give macros access to data shared a
 
 
 <h1>How do I run Memory for Macros?</h1>
-automatic startup
-"refresh memory"
-"unload memory"
+<p>
+Memroy For Macros is started when VB code instantiates it like this:
+<pre>
+dim memoryApp As Object
+memoryApp = CreateObject("MemoryForMacros.Application")
+</pre>
+Note that the memoryApp object will not have any intellisense because it is typed as Object.
+</p>
+<p>
+Chances are you will never need to do this, though, because the cache.bas file has helper functions that take care of the loading details and make it very easy to access dictionaries without worrying about the Memory For Macros object.  Simply using one of the helper functions will load Memory For Macros if necessary.  If these helper functions don't work for you and you feel adventuresome, you can browse through the comments of the Memory For Macros source code for interface specifics and create your own references.
+</p>
+<p>
+Most of the time you can access Memory For Macros services using the helper functions in cache.bas as well as helper functions found in other files.  For example, if you want to get a defined path, file or URL, include paths.bas and use the getPath(), getFile() or getUrl() functions.  These functions call other helper functions in cache.bas which will load Memory For Macros if needed or access the already running service.  The files that you can include to access Memory For Macros dictionaries are:
+<ul>
+<li>apps.bas</li>
+<li>menus.bas</li>
+<li>paths.bas</li>
+<li>people.bas</li>
+<li>settings.bas</li>
+<li>snippets.bas</li>
+<li>touch.bas</li>
+</ul>
+</p>
 
 <h1>What data files are available out-of-the-box?</h1>
 data files and the macros that use them.
@@ -25,4 +45,7 @@ cache.bas
 After changing data files, say  "refresh memroy"
 References to other data items/dictionaries.
 Be sure to "refresh memory"
+automatic startup
+"refresh memory"
+"unload memory"
 
