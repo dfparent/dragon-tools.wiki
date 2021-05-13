@@ -6,7 +6,7 @@ Memory for Macros is a utility application that remains resident in memory as a 
 Memory for Macros does two main things:
 <ul>
 <li>keeps in memory any number of "dictionaries" which contains 1 or more entries that can be accessed by macros.  The dictionaries are initially loaded from data files and are kept in memory as long as Memory for Macros is running.  Changes to the dictionaries can be made to the files on disk and will be available to macros the next time Memory for Macros is reloaded.  Alternatively, dictionaries can be changed by macros in real time and those changes can be then saved to disk in real time.  This is very powerful functionality that can give macros access to data shared across macro runs.  This data can keep state or remember settings or can access large collections of data without having to reload the data with each macro run, providing a performance benefit.</li>
-<li>provides a way to execute commands in a delayed fashion.  This can be useful when you have a macro does not seem to want to execute steps in proper order.  This is especially true when Dragon does not seem to want to execute a command until after the macro process finishes.  When you have multiple of these types of commands that you want to run from the same macro, you need the Memory for Macros Delayed Commands. For example, sometimes multiple HeardWord commands in the same macro don't seem to run in proper order.  When inserting Wait statements doesn't solve the problem, the Memory for Macros that delayed commands most likely will.</li>
+<li>provides a way to execute commands in a delayed fashion.  This can be useful when you have a macro does not seem to want to execute steps in proper order.  This is especially true when Dragon does not seem to want to execute a command until after the macro process finishes.  When you have multiple of these types of commands that you want to run from the same macro, you need the Memory for Macros Delayed Commands. For example, sometimes multiple HeardWord commands in the same macro don't seem to run in proper order.  When inserting Wait statements doesn't solve the problem, the Memory for Macros delayed commands most likely will.  You can also use this function to have commands repeat a specified number of times.</li>
 </ul>
 </p>
 
@@ -105,5 +105,15 @@ To create your own dictionaries you need to:
 
 <h1>How do I use the Delayed Commands feature?</h1>
 <p>
-
+You can use the Delayed Command helper functions found in cache.bas.
+<table>
+<tr><td>Delayed Command Function</td><td>Description</td></tr>
+<tr><td>AddDelayedCommand</td><td>Adds a delayed command to the queue.  This does NOT cause the command to execute, but only adds it to the queue.  The order that you add them to the queue will determine the order in which they are run.</td></tr>
+<tr><td>RunDelayedCommands</td><td>Runs all the queued commands in order and with the prescribed delays.</td></tr>
+<tr><td>KillDelayedCommands</td><td>Stops the queue of delayed commands from executing.  You can issue this command by saying "stop commands". </td></tr>
+<tr><td>ClearDelayedCommands</td><td>Empties the delayed command queue.  After commands are executed, they will remain in the queue and can be re-executed.  Before you want to run a new set of delayed commands, use this function to empty the queue.</td></tr>
+</table>
+</p>
+<p>
+You can use these functions in your own macros.  You can also see them in action in the "repeat commands" and "play commands" macros.
 </p>
