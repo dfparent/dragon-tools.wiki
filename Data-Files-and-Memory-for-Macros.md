@@ -3,12 +3,12 @@
 Memory for Macros is a utility application that remains resident in memory as a COM server.  VB code like KnowBrainer macros can access this application by creating an object reference to the Memory for Macros application.  The Memory for Macros application automatically starts the first time a macro creates a reference to it and remains running until commanded to unload or at user log off.  
 </p>
 <p>
-Memory for Macros keeps in memory any number of "dictionaries" which contains 1 or more entries that can be accessed by macros.  The dictionaries are initially loaded from data files and are kept in memory as long as Memory for Macros is running.  Changes to the dictionaries can be made to the files on disk and will be available to macros the next time Memory for Macros is reloaded.  Alternatively, dictionaries can be changed by macros in real time and those changes can be then saved to disk in real time.
+Memory for Macros does two main things:
+<ul>
+<li>keeps in memory any number of "dictionaries" which contains 1 or more entries that can be accessed by macros.  The dictionaries are initially loaded from data files and are kept in memory as long as Memory for Macros is running.  Changes to the dictionaries can be made to the files on disk and will be available to macros the next time Memory for Macros is reloaded.  Alternatively, dictionaries can be changed by macros in real time and those changes can be then saved to disk in real time.  This is very powerful functionality that can give macros access to data shared across macro runs.  This data can keep state or remember settings or can access large collections of data without having to reload the data with each macro run, providing a performance benefit.</li>
+<li>provides a way to execute commands in a delayed fashion.  This can be useful when you have a macro does not seem to want to execute steps in proper order.  This is especially true when Dragon does not seem to want to execute a command until after the macro process finishes.  When you have multiple of these types of commands that you want to run from the same macro, you need the Memory for Macros Delayed Commands. For example, sometimes multiple HeardWord commands in the same macro don't seem to run in proper order.  When inserting Wait statements doesn't solve the problem, the Memory for Macros that delayed commands most likely will.</li>
+</ul>
 </p>
-<p>
-This is very powerful functionality that can give macros access to data shared across macro runs.  This data can keep state or remember settings or can access large collections of data without having to reload the data with each macro run, providing a performance benefit.  
-</p>
-
 
 <h1>How do I run Memory for Macros?</h1>
 <p>
@@ -102,3 +102,8 @@ To create your own dictionaries you need to:
 <li>Create helper function(s) to provide easy access to your new dictionary, following the example of existing helper functions.</li>
 <li>Optionally create a separate bas file to provide additional helper functions to access your dictionary as needed.  Additional code files make it easier to see what functions should be used when importing into macros.</li>
 </ul>
+
+<h1>How do I use the Delayed Commands feature?</h1>
+<p>
+
+</p>
