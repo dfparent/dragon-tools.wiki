@@ -105,7 +105,7 @@ To create your own dictionaries you need to:
 
 <h1>How do I use the Delayed Commands feature?</h1>
 <p>
-You can use the Delayed Command helper functions found in cache.bas.
+You can use the Delayed Command helper functions found in cache.bas.  This set of functions are really convenient in certain circumstances.  I created it because I found that "EmulateRecognition" in KnowBrainer does not work.  If you have a number of EmulateRecognition calls in a macro, they do not execute in proper order.  So if you want to issue a number of commands in a particular order, you can use the Delayed Commands feature.  See cache.bas for details on how to call these methods.
 <table>
 <tr><td>Delayed Command Function</td><td>Description</td></tr>
 <tr><td>AddDelayedCommand</td><td>Adds a delayed command to the queue.  This does NOT cause the command to execute, but only adds it to the queue.  The order that you add them to the queue will determine the order in which they are run.</td></tr>
