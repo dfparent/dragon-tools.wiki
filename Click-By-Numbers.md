@@ -9,6 +9,7 @@ The "Click by Numbers" application that I built adds in functionality on top of 
 <li>Configure the tool to be "sticky".  That is, once you use the tool to perform a mouse action, the tool can automatically redisplay the numbers.  By default, once you use the numbers to perform a mouse action, the numbers disappear until you tell them to reappear.</li>
 <li>Customize the transparency of the numbers</li>
 <li>Choose from 3 different methodologies that can be used to determine available UI elements.  Some methodologies are very fast, but produce few results or other methodologies are slower but produce more results, depending on the application.  Some methodologies for some applications runs excruciatingly slow, so I tend to disable those methodologies for those particular applications.</li>
+<li>Choose to "prefetch" the flags. If you have an application that you sometimes display numbers and sometimes don't, and just want the numbers ready to be used if you want them, you can prefetch them which means that it loads the numbers in the background but does not display them. By doing this, when you choose to display the numbers, they display much more quickly.
 </ul>
 </p>
 <p>
