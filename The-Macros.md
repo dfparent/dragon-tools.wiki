@@ -1,6 +1,14 @@
 <h1>Migrating Macros</h1>
 
-There are many new macros in my collection.  There are also some improvements/bug fixes in the KnowBrainer commands and some KnowBrainer commands that I don't have use for and have disabled or deleted.  Unfortunately, KnowBrainer stores all macros in a huge XML file which are difficult to do diffs on.  If you have your own personal macros in the original MyKBCommannds.xml file, you will have to manually copy them into mine if you wish to use it.  Note that any updates that I make available will also need to be merged with your own customizations of your local MyKBCommands.xml.  Perhaps in the future KnowBrainer will fix this by splitting their commands up into multiple files and allow "including" command files.  This would make upgrading and sharing commands much, much easier!  (Hint hint!)
+There are many new macros in my collection.  There are also some improvements/bug fixes in the KnowBrainer commands and some KnowBrainer commands that I don't have use for and have disabled or deleted.  Unfortunately, KnowBrainer stores all macros in a huge XML file which are difficult to do diffs on which is why I created the KBCommandsDiff tool.  If you have your own personal macros in the original MyKBCommannds.xml file, you can use KBCommandsDiff to identify the actual changes in the commands file.  Comparison editors compare files line by line so when you compare 2 XML files, it can show MANY differences which are not really differences at all because the order of the contents of the XML file can change without changing the meaning of the data.  KBCommandsDiff lets you do a logical XML compare of the two command files so you can see what has actually changed, even if commands have moved around within the XML structure. Any updates that I make available in my command files will need to be merged with your own customizations of your local MyKBCommands.xml.  To do this:
+<ol>
+<li>Run KBCommandsDiff (C:\Users\KnowBrainer\CommonModules\KBCommandsDiff\KBCommandsDiff.exe</li>
+<li>In the tool, select each of the files you want to compare.</li>
+<li>Pick your comparison tool of choice.  KBCommandsDiff curates the XML files and stores them in temporary files so that normal comparison editors can do a line by line comparison and show you the actual differences.</li>
+<li>Review the changes in the comparison tool and note which commands you would like to copy over.</li>
+<li>At this point, you have to manually copy those commands from the old command file into the new command file.  The nice thing is that KBCommandsDiff shows you exactly what needs to be changed and only what needs to be changed.</li>
+<li>Save the changes to the new commands file.</li>
+</ol>
 
 <h1>How my macros work</h1>
 <h2>Overcoming a nasty Knowbrainer bug</h2>
